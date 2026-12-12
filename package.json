@@ -1,0 +1,14 @@
+{
+  "name": "event-bus",
+  "version": "1.0.0",
+  "description": "Node Advanced: Event Bus",
+  "license": "ISC",
+  "author": "Nicolas Albornoz",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "start": "node ./src/EventBus.js"
+  }
+}
